@@ -25,8 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://abhishek-drab-two-45.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://abhishek-drab-two-45.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-7aa2f7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="https://abhiai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://abhiai.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-7aa2f7?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
   <a href="https://www.linkedin.com/in/abhishek-sairam-gaduputi-23899b175"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ag2936@njit.edu"><img src="https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open_to-2027_roles-9ece6a?style=for-the-badge" alt="Open to 2027 roles">
